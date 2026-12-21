@@ -110,7 +110,7 @@
     "remote-redux-devtools": "^0.5.16",
     "remotedev-server": "^0.3.1",
     "rimraf": "^3.0.1",
-    "rollup": "^1.22.0",
+    "rollup": "^2.80.0",
     "rollup-plugin-babel": "^4.3.3",
     "rollup-plugin-commonjs": "^10.1.0",
     "rollup-plugin-html": "^0.2.1",
